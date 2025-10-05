@@ -1,0 +1,2 @@
+# firebaseauth.js
+firebase connection
